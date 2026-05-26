@@ -1,0 +1,6 @@
+{
+  "name": "HiellumVPN",
+  "description": "Premium Material 3 Expressive VPN Client inspired by happ. Integrates local VpnService, Android Quick Settings Tile, secure URL configuration parser, haptic feedback, and a simulated QR scanner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
